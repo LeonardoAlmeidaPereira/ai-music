@@ -1,0 +1,128 @@
+# AI Music Assistant
+
+Projeto experimental de assistência à composição musical utilizando Inteligência Artificial, análise harmônica e processamento de arquivos MIDI.
+
+## Objetivo
+
+O objetivo do projeto é desenvolver um sistema capaz de:
+
+- analisar arquivos MIDI
+- identificar tonalidade e progressões harmônicas
+- interpretar contexto musical
+- sugerir continuações harmônicas utilizando IA
+
+A proposta busca explorar como modelos de linguagem podem atuar como assistentes criativos no processo de composição musical.
+
+---
+
+# Tecnologias utilizadas
+
+- Python
+- music21
+- OpenRouter API
+- DeepSeek
+- dotenv
+
+---
+
+# Funcionamento do sistema
+
+O fluxo atual do projeto funciona da seguinte maneira:
+
+```text
+Áudio/Instrumento
+        ↓
+Conversão para MIDI
+        ↓
+Análise harmônica com music21
+        ↓
+Extração da progressão de acordes
+        ↓
+Envio do contexto musical para IA
+        ↓
+Sugestões de continuação musical
+````
+
+---
+
+# Exemplo de análise
+
+Entrada:
+
+```text
+F - D - G - Am - C
+```
+
+Exemplo de resposta da IA:
+
+```text
+Em - F - G - C
+
+A progressão mantém a sensação emocional crescente
+e cria resolução harmônica suave.
+```
+
+---
+
+# Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/seu-usuario/ai-music.git
+```
+
+Crie um ambiente virtual:
+
+```bash
+python -m venv venv
+```
+
+Ative o ambiente:
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# Configuração da API
+
+Crie um arquivo `.env`:
+
+```env
+OPENROUTER_API_KEY=sua_chave
+```
+
+---
+
+# Executando o projeto
+
+```bash
+python suggest.py
+```
+
+---
+
+# Contexto acadêmico
+
+Projeto desenvolvido como experimento de pesquisa envolvendo:
+
+* Inteligência Artificial aplicada à música
+* Sistemas interativos de composição
+* Processamento musical computacional
+* Assistência criativa baseada em IA
+
+---
+
+# Licença
+
+Projeto acadêmico e experimental.
